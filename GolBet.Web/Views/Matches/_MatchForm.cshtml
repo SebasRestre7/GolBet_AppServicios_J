@@ -8,14 +8,14 @@
         <div class="col-md-6 mb-3">
             <label asp-for="HomeTeamId" class="form-label"></label>
             <select asp-for="HomeTeamId" asp-items="ViewBag.Teams" class="form-select">
-                <option value="">— Seleccione —</option>
+                <option value="0">— Seleccione —</option>
             </select>
             <span asp-validation-for="HomeTeamId" class="text-danger"></span>
         </div>
         <div class="col-md-6 mb-3">
             <label asp-for="AwayTeamId" class="form-label"></label>
             <select asp-for="AwayTeamId" asp-items="ViewBag.Teams" class="form-select">
-                <option value="">— Seleccione —</option>
+                <option value="0">— Seleccione —</option>
             </select>
             <span asp-validation-for="AwayTeamId" class="text-danger"></span>
         </div>
@@ -23,24 +23,24 @@
 
     <div class="mb-3">
         <label asp-for="Date" class="form-label"></label>
-        <input asp-for="Date" type="datetime-local" class="form-control" />
+        <input asp-for="Date" type="datetime-local" asp-format="{0:yyyy-MM-ddTHH:mm}" class="form-control" />
         <span asp-validation-for="Date" class="text-danger"></span>
     </div>
 
     <div class="row">
         <div class="col-md-4 mb-3">
             <label asp-for="HomeOdds" class="form-label"></label>
-            <input asp-for="HomeOdds" class="form-control" />
+            <input asp-for="HomeOdds" type="text" inputmode="decimal" class="form-control" />
             <span asp-validation-for="HomeOdds" class="text-danger"></span>
         </div>
         <div class="col-md-4 mb-3">
             <label asp-for="DrawOdds" class="form-label"></label>
-            <input asp-for="DrawOdds" class="form-control" />
+            <input asp-for="DrawOdds" type="text" inputmode="decimal" class="form-control" />
             <span asp-validation-for="DrawOdds" class="text-danger"></span>
         </div>
         <div class="col-md-4 mb-3">
             <label asp-for="AwayOdds" class="form-label"></label>
-            <input asp-for="AwayOdds" class="form-control" />
+            <input asp-for="AwayOdds" type="text" inputmode="decimal" class="form-control" />
             <span asp-validation-for="AwayOdds" class="text-danger"></span>
         </div>
     </div>
